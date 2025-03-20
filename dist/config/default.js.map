@@ -1,0 +1,1 @@
+{"version":3,"file":"default.js","sourceRoot":"","sources":["../../src/config/default.ts"],"names":[],"mappings":";;AAAA,2CAA2C;AAE3C,MAAM,MAAM,GAAG;IACX,OAAO,EAAE,gBAAQ;IACjB,QAAQ,EAAE,OAAO,CAAC,GAAG,CAAC,SAAS;IAC/B,MAAM,EAAE,OAAO,CAAC,GAAG,CAAC,OAAO;CAC9B,CAAC;AAEF,kBAAe,MAAM,CAAC"}

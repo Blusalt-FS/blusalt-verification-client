@@ -1,0 +1,32 @@
+{
+  "name": "blusalt-verification-client",
+  "version": "1.0.0",
+  "description": "Blusalt SDK for TrustPro Verifications",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Trustpro",
+    "Verification",
+    "Verification",
+    "Client",
+    "blusalt"
+  ],
+  "author": "Akomolafe Tosin",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/config": "^3.3.5",
+    "@types/node": "^22.13.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "axios": "^1.8.4",
+    "config": "^3.3.12",
+    "dotenv": "^16.4.7"
+  }
+}
